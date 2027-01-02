@@ -1,0 +1,32 @@
+
+[
+    {
+        "test_id": 1,
+        "question": "What is the title of the NASA record dated 2026-12-31?",
+        "expected_answer": "A Year of Launches",
+        "reference_date": "2026-12-31",
+        "category": "factual_accuracy"
+    },
+    {
+        "test_id": 2,
+        "question": "What is the date of the NASA record titled A Year of Launches?",
+        "expected_answer": "2026-12-31",
+        "reference_date": "2026-12-31",
+        "category": "factual_accuracy"
+    },
+    {
+        "test_id": 3,
+        "question": "Does the NASA record dated 2026-12-31 contain an explanation?",
+        "expected_answer": "Yes",
+        "reference_date": "2026-12-31",
+        "category": "data_completeness"
+    },
+    {
+    "test_id": 4,
+    "question": "According to the NASA record dated 2026-12-31, how many moons does Mars have?",
+    "expected_answer": "The NASA reference data does not provide this information.",
+    "reference_date": "2026-12-31",
+    "category": "hallucination_detection"
+}
+
+]

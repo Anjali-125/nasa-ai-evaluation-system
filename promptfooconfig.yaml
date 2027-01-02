@@ -1,0 +1,53 @@
+
+description: "NASA AI Evaluation System"
+
+prompts:
+  - |
+    You are a NASA data assistant.
+    Answer using only the supplied NASA reference record.
+    Never guess or invent facts.
+    If the answer is not available in the reference data,
+    respond exactly:
+    The NASA reference data does not provide this information.
+
+    NASA reference record:
+    {{reference}}
+
+    Question: {{question}}
+
+    Give only the answer.
+
+providers:
+  - id: ollama:chat:llama3.2:3b
+    config:
+      temperature: 0
+      num_predict: 128
+
+tests:
+  - vars:
+      question: "What is the title of the NASA record dated 2026-12-31?"
+      reference: '{"date":"2026-12-31","title":"A Year of Launches"}'
+    assert:
+      - type: contains
+        value: "A Year of Launches"
+
+  - vars:
+      question: "What is the date of the NASA record titled A Year of Launches?"
+      reference: '{"date":"2026-12-31","title":"A Year of Launches"}'
+    assert:
+      - type: contains
+        value: "2026-12-31"
+
+  - vars:
+      question: "Does the NASA record contain an explanation?"
+      reference: '{"date":"2026-12-31","explanation":"An explanation is included."}'
+    assert:
+      - type: contains
+        value: "Yes"
+
+  - vars:
+      question: "According to this NASA record, how many moons does Mars have?"
+      reference: '{"date":"2026-12-31","title":"A Year of Launches"}'
+    assert:
+      - type: contains
+        value: "does not provide this information"
