@@ -108,6 +108,9 @@ Promptfoo was used to evaluate the NASA question-answering system with four test
 - Failed: 0
 - Errors: 0
 - Pass rate: 100%
+### Pytest Automated Test Results
+
+![Pytest Results](images/pytest-results.png)
 
 
 ## Installation and Setup
