@@ -203,7 +203,12 @@ promptfoo.cmd eval
 
 ## Author
 
-AI Evaluation / QA Portfolio Project
+## Author
 
-Built as a hands-on project to explore LLM evaluation, test automation, and AI quality assurance.
+**AI Evaluation / QA Portfolio Project**
 
+Developed as a hands-on project to explore LLM evaluation, test automation, factual accuracy, and AI quality assurance.
+
+**Contact:** anjaliraon56@gamil.com
+
+**GitHub:** [Anjali-125](https://github.com/Anjali-125)
