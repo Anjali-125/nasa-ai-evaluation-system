@@ -88,6 +88,11 @@ The evaluation dataset currently contains four test cases:
 | Pass Rate | 100% |
 
 **Evaluation Limitation:** These results are based on four test cases and basic text-matching/refusal-phrase checks. They represent an initial baseline, not a comprehensive measurement of factual accuracy or hallucination prevention.
+### Actual Python Evaluation Output
+
+![Evaluation Details](images/evaluation-details.png)
+
+![Evaluation Summary](images/evaluation-results.png)
 
 
 ## Installation and Setup
