@@ -8,7 +8,7 @@ This project demonstrates an AI evaluation framework built using publicly availa
 The system evaluates AI-generated answers for factual accuracy, data completeness, and hallucination refusal using Python, Pytest, Ollama, and Promptfoo.
 
 ### System Architecture
-![NASA AI Evaluation System Architecture](images/architecture.png?v=2)
+![NASA AI Evaluation System Architecture](images/architecture.png)
 ### Data Source
 
 NASA reference data is collected from the NASA Science website's public APOD data endpoint.
@@ -45,6 +45,15 @@ nasa-ai-evaluation-system/
 ├── data/
 │   ├── evaluation_dataset.json
 │   └── nasa_reference_data.json
+│
+├── images/
+│   ├── architecture.png
+│   ├── evaluation-comparison.png
+│   ├── evaluation-details.png
+│   ├── evaluation-results.png
+│   ├── promptfoo-details.png
+│   ├── promptfoo-results.png
+│   └── pytest-results.png
 │
 ├── tests/
 │   └── test_evaluator.py
@@ -111,6 +120,11 @@ Promptfoo was used to evaluate the NASA question-answering system with four test
 ### Pytest Automated Test Results
 
 ![Pytest Results](images/pytest-results.png)
+
+
+### Evaluation Results Across Testing Frameworks
+
+![NASA AI Evaluation Results](images/evaluation-comparison.png)
 
 
 ## Installation and Setup
