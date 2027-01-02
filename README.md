@@ -201,7 +201,7 @@ promptfoo.cmd eval
 - Integrate continuous integration using GitHub Actions.
 - Generate detailed evaluation reports.
 
-## Author
+
 
 ## Author
 
@@ -209,6 +209,6 @@ promptfoo.cmd eval
 
 Developed as a hands-on project to explore LLM evaluation, test automation, factual accuracy, and AI quality assurance.
 
-**Contact:** anjaliraon56@gamil.com
+**Contact:** anjaliraon56@gmail.com
 
 **GitHub:** [Anjali-125](https://github.com/Anjali-125)
