@@ -94,6 +94,21 @@ The evaluation dataset currently contains four test cases:
 
 ![Evaluation Summary](images/evaluation-results.png)
 
+### Promptfoo Evaluation Results
+
+Promptfoo was used to evaluate the NASA question-answering system with four test cases, including factual accuracy and refusal when information was not available in the reference data.
+
+![Promptfoo Evaluation Details](images/promptfoo-details.png)
+
+![Promptfoo Evaluation Summary](images/promptfoo-results.png)
+
+**Results:**
+- Total test cases: 4
+- Passed: 4
+- Failed: 0
+- Errors: 0
+- Pass rate: 100%
+
 
 ## Installation and Setup
 
